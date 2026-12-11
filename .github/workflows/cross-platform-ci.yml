@@ -22,7 +22,7 @@ jobs:
         if: ${{ hashFiles('**/requirements*.txt', '**/pyproject.toml', '**/setup.py') != '' }}
         uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Install Python dependencies
         if: ${{ hashFiles('**/requirements*.txt', '**/pyproject.toml', '**/setup.py') != '' }}
