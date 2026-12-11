@@ -151,7 +151,7 @@ class LogPanel(QWidget):
 
         self.log_text = QTextEdit()
         self.log_text.setReadOnly(True)
-        self.log_text.setMaximumBlockCount(1000)
+        self.log_text.document().setMaximumBlockCount(1000)
         layout.addWidget(self.log_text)
 
         self.clear_btn = QPushButton("Clear Log")
