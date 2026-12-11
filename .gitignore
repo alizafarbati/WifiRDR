@@ -43,3 +43,7 @@ Thumbs.db
 # Application data
 *.db
 *.sqlite
+# Environment / secrets
+.env
+.env.*
+!.env.example
